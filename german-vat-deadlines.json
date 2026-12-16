@@ -1,0 +1,392 @@
+[
+  {
+    "due_date": "2026-12-28",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Nov 2026 due",
+    "detail": "Zusammenfassende Meldung for Nov 2026, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-01-11",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Dec 2026 due · standard",
+    "detail": "Monthly UStVA for Dec 2026, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-01-11",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Nov 2026 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Nov 2026 with Dauerfristverlängerung (+1 month). Payment due the same day."
+  },
+  {
+    "due_date": "2027-01-11",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Q4 2026 due · quarterly standard",
+    "detail": "Quarterly UStVA for Q4 2026, standard deadline."
+  },
+  {
+    "due_date": "2027-01-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Dec 2026 due",
+    "detail": "Zusammenfassende Meldung for Dec 2026, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-01-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Q4 2026 due · quarterly",
+    "detail": "Quarterly Zusammenfassende Meldung for Q4 2026."
+  },
+  {
+    "due_date": "2027-01-31",
+    "type": "OSS",
+    "title": "EU OSS return Q4 2026 due (via BZSt)",
+    "detail": "Union OSS return for Q4 2026, due the last day of the month after the quarter. OSS deadlines do NOT move when they fall on a weekend or public holiday; payment must arrive by the same date."
+  },
+  {
+    "due_date": "2027-02-10",
+    "type": "Sondervorauszahlung",
+    "title": "German Sondervorauszahlung 2027 due",
+    "detail": "Special prepayment: one eleventh of the previous year’s preliminary VAT. Only for monthly filers who use the filing extension (Dauerfristverlängerung)."
+  },
+  {
+    "due_date": "2027-02-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Dec 2026 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Dec 2026 with Dauerfristverlängerung (+1 month). Payment due the same day."
+  },
+  {
+    "due_date": "2027-02-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Jan 2027 due · standard",
+    "detail": "Monthly UStVA for Jan 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-02-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Q4 2026 due · quarterly with Dauerfrist",
+    "detail": "Quarterly UStVA for Q4 2026 with Dauerfristverlängerung."
+  },
+  {
+    "due_date": "2027-02-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Jan 2027 due",
+    "detail": "Zusammenfassende Meldung for Jan 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-03-01",
+    "type": "Annual return",
+    "title": "German annual VAT return 2025 due · filed by tax advisor",
+    "detail": "Umsatzsteuer-Jahreserklärung for 2025 with the automatic tax-advisor extension (§ 149(3) AO). 28 Feb 2027 is a Sunday, so the deadline moves to Monday 1 Mar 2027."
+  },
+  {
+    "due_date": "2027-03-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Feb 2027 due · standard",
+    "detail": "Monthly UStVA for Feb 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-03-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Jan 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Jan 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-03-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Feb 2027 due",
+    "detail": "Zusammenfassende Meldung for Feb 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-04-12",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Feb 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Feb 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-04-12",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Mar 2027 due · standard",
+    "detail": "Monthly UStVA for Mar 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-04-12",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Q1 2027 due · quarterly standard",
+    "detail": "Quarterly UStVA for Q1 2027, standard deadline."
+  },
+  {
+    "due_date": "2027-04-26",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Mar 2027 due",
+    "detail": "Zusammenfassende Meldung for Mar 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-04-26",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Q1 2027 due · quarterly",
+    "detail": "Quarterly Zusammenfassende Meldung for Q1 2027, due the 25th of the month after the quarter (§ 18a UStG), weekend/holiday-adjusted."
+  },
+  {
+    "due_date": "2027-04-30",
+    "type": "OSS",
+    "title": "EU OSS return Q1 2027 due (via BZSt)",
+    "detail": "Union OSS return for Q1 2027, due the last day of the month after the quarter. OSS deadlines do NOT move when they fall on a weekend or public holiday; payment must arrive by the same date."
+  },
+  {
+    "due_date": "2027-05-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Apr 2027 due · standard",
+    "detail": "Monthly UStVA for Apr 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-05-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Mar 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Mar 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-05-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Q1 2027 due · quarterly with Dauerfrist",
+    "detail": "Quarterly UStVA for Q1 2027 with the one-month filing extension (Dauerfristverlängerung)."
+  },
+  {
+    "due_date": "2027-05-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Apr 2027 due",
+    "detail": "Zusammenfassende Meldung for Apr 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-06-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Apr 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Apr 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-06-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) May 2027 due · standard",
+    "detail": "Monthly UStVA for May 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-06-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) May 2027 due",
+    "detail": "Zusammenfassende Meldung for May 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-07-12",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Jun 2027 due · standard",
+    "detail": "Monthly UStVA for Jun 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-07-12",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) May 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for May 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-07-12",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Q2 2027 due · quarterly standard",
+    "detail": "Quarterly UStVA for Q2 2027, standard deadline."
+  },
+  {
+    "due_date": "2027-07-26",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Jun 2027 due",
+    "detail": "Zusammenfassende Meldung for Jun 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-07-26",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Q2 2027 due · quarterly",
+    "detail": "Quarterly Zusammenfassende Meldung for Q2 2027, due the 25th of the month after the quarter (§ 18a UStG), weekend/holiday-adjusted."
+  },
+  {
+    "due_date": "2027-07-31",
+    "type": "OSS",
+    "title": "EU OSS return Q2 2027 due (via BZSt)",
+    "detail": "Union OSS return for Q2 2027, due the last day of the month after the quarter. OSS deadlines do NOT move when they fall on a weekend or public holiday; payment must arrive by the same date."
+  },
+  {
+    "due_date": "2027-08-02",
+    "type": "Annual return",
+    "title": "German annual VAT return 2026 due · without tax advisor",
+    "detail": "Umsatzsteuer-Jahreserklärung for 2026, standard deadline (§ 149 AO). 31 Jul 2027 is a Saturday, so the deadline moves to Monday 2 Aug 2027."
+  },
+  {
+    "due_date": "2027-08-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Jul 2027 due · standard",
+    "detail": "Monthly UStVA for Jul 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-08-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Jun 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Jun 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-08-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Q2 2027 due · quarterly with Dauerfrist",
+    "detail": "Quarterly UStVA for Q2 2027 with the one-month filing extension (Dauerfristverlängerung)."
+  },
+  {
+    "due_date": "2027-08-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Jul 2027 due",
+    "detail": "Zusammenfassende Meldung for Jul 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-09-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Aug 2027 due · standard",
+    "detail": "Monthly UStVA for Aug 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-09-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Jul 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Jul 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-09-27",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Aug 2027 due",
+    "detail": "Zusammenfassende Meldung for Aug 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-10-11",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Aug 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Aug 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-10-11",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Q3 2027 due · quarterly standard",
+    "detail": "Quarterly UStVA for Q3 2027, standard deadline."
+  },
+  {
+    "due_date": "2027-10-11",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Sep 2027 due · standard",
+    "detail": "Monthly UStVA for Sep 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-10-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Q3 2027 due · quarterly",
+    "detail": "Quarterly Zusammenfassende Meldung for Q3 2027, due the 25th of the month after the quarter (§ 18a UStG), weekend/holiday-adjusted."
+  },
+  {
+    "due_date": "2027-10-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Sep 2027 due",
+    "detail": "Zusammenfassende Meldung for Sep 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-10-31",
+    "type": "OSS",
+    "title": "EU OSS return Q3 2027 due (via BZSt)",
+    "detail": "Union OSS return for Q3 2027, due the last day of the month after the quarter. OSS deadlines do NOT move when they fall on a weekend or public holiday; payment must arrive by the same date."
+  },
+  {
+    "due_date": "2027-11-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Oct 2027 due · standard",
+    "detail": "Monthly UStVA for Oct 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-11-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Q3 2027 due · quarterly with Dauerfrist",
+    "detail": "Quarterly UStVA for Q3 2027 with the one-month filing extension (Dauerfristverlängerung)."
+  },
+  {
+    "due_date": "2027-11-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Sep 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Sep 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-11-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Oct 2027 due",
+    "detail": "Zusammenfassende Meldung for Oct 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2027-12-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Nov 2027 due · standard",
+    "detail": "Monthly UStVA for Nov 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-12-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Oct 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Oct 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2027-12-27",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Nov 2027 due",
+    "detail": "Zusammenfassende Meldung for Nov 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2028-01-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Dec 2027 due · standard",
+    "detail": "Monthly UStVA for Dec 2027, standard deadline (no Dauerfrist). Payment is due the same day."
+  },
+  {
+    "due_date": "2028-01-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Nov 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Nov 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2028-01-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Q4 2027 due · quarterly standard",
+    "detail": "Quarterly UStVA for Q4 2027, standard deadline."
+  },
+  {
+    "due_date": "2028-01-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Dec 2027 due",
+    "detail": "Zusammenfassende Meldung for Dec 2027, due the 25th of the following month (§ 18a UStG), weekend/holiday-adjusted. The ZM never gets the Dauerfrist extension."
+  },
+  {
+    "due_date": "2028-01-25",
+    "type": "ZM",
+    "title": "German ZM (EC Sales List) Q4 2027 due · quarterly",
+    "detail": "Quarterly Zusammenfassende Meldung for Q4 2027, due the 25th of the month after the quarter (§ 18a UStG), weekend/holiday-adjusted."
+  },
+  {
+    "due_date": "2028-01-31",
+    "type": "OSS",
+    "title": "EU OSS return Q4 2027 due (via BZSt)",
+    "detail": "Union OSS return for Q4 2027, due the last day of the month after the quarter. OSS deadlines do NOT move when they fall on a weekend or public holiday; payment must arrive by the same date."
+  },
+  {
+    "due_date": "2028-02-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Dec 2027 due · with Dauerfrist",
+    "detail": "Monthly UStVA for Dec 2027 with the one-month filing extension (Dauerfristverlängerung). Payment is due the same day."
+  },
+  {
+    "due_date": "2028-02-10",
+    "type": "UStVA",
+    "title": "German VAT return (UStVA) Q4 2027 due · quarterly with Dauerfrist",
+    "detail": "Quarterly UStVA for Q4 2027 with the one-month filing extension (Dauerfristverlängerung)."
+  },
+  {
+    "due_date": "2028-02-29",
+    "type": "Annual return",
+    "title": "German annual VAT return 2026 due · filed by tax advisor",
+    "detail": "Umsatzsteuer-Jahreserklärung for 2026 with the automatic tax-advisor extension (§ 149(3) AO). 2028 is a leap year, so the deadline is Tuesday 29 Feb 2028."
+  }
+]

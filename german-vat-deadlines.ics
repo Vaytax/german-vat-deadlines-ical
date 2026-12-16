@@ -1,0 +1,1123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vaytax//German VAT Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:German VAT deadlines (Vaytax)
+BEGIN:VEVENT
+UID:zm-nov2026-2026@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:German ZM (EC Sales List) Nov 2026 due
+DESCRIPTION:Zusammenfassende Meldung for Nov 2026\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Nov 2026 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-dec2026-std-2026@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:German VAT return (UStVA) Dec 2026 due · standard
+DESCRIPTION:Monthly UStVA for Dec 2026\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Dec 2026 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-nov2026-df-2026@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:German VAT return (UStVA) Nov 2026 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Nov 2026 with Dauerfristverlängerung (+1 m
+ onth). Payment due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Nov 2026 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-q42026-std-2026@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:German VAT return (UStVA) Q4 2026 due · quarterly standard
+DESCRIPTION:Quarterly UStVA for Q4 2026\, standard deadline. Details: htt
+ ps://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Q4 2026 due · quarterly
+  standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-dec2026-2026@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:German ZM (EC Sales List) Dec 2026 due
+DESCRIPTION:Zusammenfassende Meldung for Dec 2026\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Dec 2026 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-q42026-2026@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:German ZM (EC Sales List) Q4 2026 due · quarterly
+DESCRIPTION:Quarterly Zusammenfassende Meldung for Q4 2026. Details: http
+ s://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Q4 2026 due · quarterly
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-q42026-2026@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:EU OSS return Q4 2026 due (via BZSt)
+DESCRIPTION:Union OSS return for Q4 2026\, due the last day of the month 
+ after the quarter. OSS deadlines do NOT move when they fall on a weekend 
+ or public holiday\; payment must arrive by the same date. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: EU OSS return Q4 2026 due (via BZSt)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sva-2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:German Sondervorauszahlung 2027 due
+DESCRIPTION:Special prepayment: one eleventh of the previous year’s pre
+ liminary VAT. Only for monthly filers who use the filing extension (Dauer
+ fristverlängerung). Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German Sondervorauszahlung 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-dec2026-df-2026@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:German VAT return (UStVA) Dec 2026 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Dec 2026 with Dauerfristverlängerung (+1 m
+ onth). Payment due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Dec 2026 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-jan2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:German VAT return (UStVA) Jan 2027 due · standard
+DESCRIPTION:Monthly UStVA for Jan 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Jan 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-q42026-df-2026@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:German VAT return (UStVA) Q4 2026 due · quarterly with Dauerfris
+ t
+DESCRIPTION:Quarterly UStVA for Q4 2026 with Dauerfristverlängerung. Det
+ ails: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Q4 2026 due · quarterly
+  with Dauerfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-jan2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:German ZM (EC Sales List) Jan 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Jan 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Jan 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-2025-adv-2026@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:German annual VAT return 2025 due · filed by tax advisor
+DESCRIPTION:Umsatzsteuer-Jahreserklärung for 2025 with the automatic tax
+ -advisor extension (§ 149(3) AO). 28 Feb 2027 is a Sunday\, so the deadl
+ ine moves to Monday 1 Mar 2027. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German annual VAT return 2025 due · filed by tax 
+ advisor
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-feb2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:German VAT return (UStVA) Feb 2027 due · standard
+DESCRIPTION:Monthly UStVA for Feb 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Feb 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-jan2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:German VAT return (UStVA) Jan 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Jan 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Jan 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-feb2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:German ZM (EC Sales List) Feb 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Feb 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Feb 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-feb2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:German VAT return (UStVA) Feb 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Feb 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Feb 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-mar2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:German VAT return (UStVA) Mar 2027 due · standard
+DESCRIPTION:Monthly UStVA for Mar 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Mar 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-q12027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:German VAT return (UStVA) Q1 2027 due · quarterly standard
+DESCRIPTION:Quarterly UStVA for Q1 2027\, standard deadline. Details: htt
+ ps://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Q1 2027 due · quarterly
+  standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-mar2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:German ZM (EC Sales List) Mar 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Mar 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Mar 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-q12027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:German ZM (EC Sales List) Q1 2027 due · quarterly
+DESCRIPTION:Quarterly Zusammenfassende Meldung for Q1 2027\, due the 25th
+  of the month after the quarter (§ 18a UStG)\, weekend/holiday-adjusted.
+  Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Q1 2027 due · quarterly
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-q12027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:EU OSS return Q1 2027 due (via BZSt)
+DESCRIPTION:Union OSS return for Q1 2027\, due the last day of the month 
+ after the quarter. OSS deadlines do NOT move when they fall on a weekend 
+ or public holiday\; payment must arrive by the same date. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: EU OSS return Q1 2027 due (via BZSt)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-apr2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:German VAT return (UStVA) Apr 2027 due · standard
+DESCRIPTION:Monthly UStVA for Apr 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Apr 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-mar2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:German VAT return (UStVA) Mar 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Mar 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Mar 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-q12027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:German VAT return (UStVA) Q1 2027 due · quarterly with Dauerfris
+ t
+DESCRIPTION:Quarterly UStVA for Q1 2027 with the one-month filing extensi
+ on (Dauerfristverlängerung). Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Q1 2027 due · quarterly
+  with Dauerfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-apr2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:German ZM (EC Sales List) Apr 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Apr 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Apr 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-apr2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:German VAT return (UStVA) Apr 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Apr 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Apr 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-may2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:German VAT return (UStVA) May 2027 due · standard
+DESCRIPTION:Monthly UStVA for May 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) May 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-may2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:German ZM (EC Sales List) May 2027 due
+DESCRIPTION:Zusammenfassende Meldung for May 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) May 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-jun2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:German VAT return (UStVA) Jun 2027 due · standard
+DESCRIPTION:Monthly UStVA for Jun 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Jun 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-may2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:German VAT return (UStVA) May 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for May 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) May 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-q22027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:German VAT return (UStVA) Q2 2027 due · quarterly standard
+DESCRIPTION:Quarterly UStVA for Q2 2027\, standard deadline. Details: htt
+ ps://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Q2 2027 due · quarterly
+  standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-jun2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:German ZM (EC Sales List) Jun 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Jun 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Jun 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-q22027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:German ZM (EC Sales List) Q2 2027 due · quarterly
+DESCRIPTION:Quarterly Zusammenfassende Meldung for Q2 2027\, due the 25th
+  of the month after the quarter (§ 18a UStG)\, weekend/holiday-adjusted.
+  Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Q2 2027 due · quarterly
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-q22027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:EU OSS return Q2 2027 due (via BZSt)
+DESCRIPTION:Union OSS return for Q2 2027\, due the last day of the month 
+ after the quarter. OSS deadlines do NOT move when they fall on a weekend 
+ or public holiday\; payment must arrive by the same date. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: EU OSS return Q2 2027 due (via BZSt)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-2026-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:German annual VAT return 2026 due · without tax advisor
+DESCRIPTION:Umsatzsteuer-Jahreserklärung for 2026\, standard deadline (
+ § 149 AO). 31 Jul 2027 is a Saturday\, so the deadline moves to Monday 2
+  Aug 2027. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German annual VAT return 2026 due · without tax a
+ dvisor
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-jul2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:German VAT return (UStVA) Jul 2027 due · standard
+DESCRIPTION:Monthly UStVA for Jul 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Jul 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-jun2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:German VAT return (UStVA) Jun 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Jun 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Jun 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-q22027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:German VAT return (UStVA) Q2 2027 due · quarterly with Dauerfris
+ t
+DESCRIPTION:Quarterly UStVA for Q2 2027 with the one-month filing extensi
+ on (Dauerfristverlängerung). Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Q2 2027 due · quarterly
+  with Dauerfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-jul2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:German ZM (EC Sales List) Jul 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Jul 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Jul 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-aug2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:German VAT return (UStVA) Aug 2027 due · standard
+DESCRIPTION:Monthly UStVA for Aug 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Aug 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-jul2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:German VAT return (UStVA) Jul 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Jul 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Jul 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-aug2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:German ZM (EC Sales List) Aug 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Aug 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Aug 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-aug2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:German VAT return (UStVA) Aug 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Aug 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Aug 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-q32027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:German VAT return (UStVA) Q3 2027 due · quarterly standard
+DESCRIPTION:Quarterly UStVA for Q3 2027\, standard deadline. Details: htt
+ ps://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Q3 2027 due · quarterly
+  standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-sep2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:German VAT return (UStVA) Sep 2027 due · standard
+DESCRIPTION:Monthly UStVA for Sep 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Sep 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-q32027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:German ZM (EC Sales List) Q3 2027 due · quarterly
+DESCRIPTION:Quarterly Zusammenfassende Meldung for Q3 2027\, due the 25th
+  of the month after the quarter (§ 18a UStG)\, weekend/holiday-adjusted.
+  Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Q3 2027 due · quarterly
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-sep2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:German ZM (EC Sales List) Sep 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Sep 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Sep 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-q32027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:EU OSS return Q3 2027 due (via BZSt)
+DESCRIPTION:Union OSS return for Q3 2027\, due the last day of the month 
+ after the quarter. OSS deadlines do NOT move when they fall on a weekend 
+ or public holiday\; payment must arrive by the same date. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: EU OSS return Q3 2027 due (via BZSt)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-oct2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:German VAT return (UStVA) Oct 2027 due · standard
+DESCRIPTION:Monthly UStVA for Oct 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Oct 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-q32027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:German VAT return (UStVA) Q3 2027 due · quarterly with Dauerfris
+ t
+DESCRIPTION:Quarterly UStVA for Q3 2027 with the one-month filing extensi
+ on (Dauerfristverlängerung). Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Q3 2027 due · quarterly
+  with Dauerfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-sep2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:German VAT return (UStVA) Sep 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Sep 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Sep 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-oct2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:German ZM (EC Sales List) Oct 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Oct 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Oct 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-nov2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:German VAT return (UStVA) Nov 2027 due · standard
+DESCRIPTION:Monthly UStVA for Nov 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Nov 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-oct2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:German VAT return (UStVA) Oct 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Oct 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Oct 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-nov2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:German ZM (EC Sales List) Nov 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Nov 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Nov 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-dec2027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:German VAT return (UStVA) Dec 2027 due · standard
+DESCRIPTION:Monthly UStVA for Dec 2027\, standard deadline (no Dauerfrist
+ ). Payment is due the same day. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Dec 2027 due · standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-nov2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:German VAT return (UStVA) Nov 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Nov 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Nov 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-q42027-std-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:German VAT return (UStVA) Q4 2027 due · quarterly standard
+DESCRIPTION:Quarterly UStVA for Q4 2027\, standard deadline. Details: htt
+ ps://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Q4 2027 due · quarterly
+  standard
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-dec2027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:German ZM (EC Sales List) Dec 2027 due
+DESCRIPTION:Zusammenfassende Meldung for Dec 2027\, due the 25th of the f
+ ollowing month (§ 18a UStG)\, weekend/holiday-adjusted. The ZM never get
+ s the Dauerfrist extension. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Dec 2027 due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zm-q42027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:German ZM (EC Sales List) Q4 2027 due · quarterly
+DESCRIPTION:Quarterly Zusammenfassende Meldung for Q4 2027\, due the 25th
+  of the month after the quarter (§ 18a UStG)\, weekend/holiday-adjusted.
+  Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German ZM (EC Sales List) Q4 2027 due · quarterly
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-q42027-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:EU OSS return Q4 2027 due (via BZSt)
+DESCRIPTION:Union OSS return for Q4 2027\, due the last day of the month 
+ after the quarter. OSS deadlines do NOT move when they fall on a weekend 
+ or public holiday\; payment must arrive by the same date. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: EU OSS return Q4 2027 due (via BZSt)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-dec2027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:German VAT return (UStVA) Dec 2027 due · with Dauerfrist
+DESCRIPTION:Monthly UStVA for Dec 2027 with the one-month filing extensio
+ n (Dauerfristverlängerung). Payment is due the same day. Details: https:
+ //vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Dec 2027 due · with Dau
+ erfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ustva-q42027-df-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:German VAT return (UStVA) Q4 2027 due · quarterly with Dauerfris
+ t
+DESCRIPTION:Quarterly UStVA for Q4 2027 with the one-month filing extensi
+ on (Dauerfristverlängerung). Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German VAT return (UStVA) Q4 2027 due · quarterly
+  with Dauerfrist
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-2026-adv-2027@vaytax.com
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20280229
+DTEND;VALUE=DATE:20280301
+SUMMARY:German annual VAT return 2026 due · filed by tax advisor
+DESCRIPTION:Umsatzsteuer-Jahreserklärung for 2026 with the automatic tax
+ -advisor extension (§ 149(3) AO). 2028 is a leap year\, so the deadline 
+ is Tuesday 29 Feb 2028. Details: https://vaytax.com/vat-calendar
+URL:https://vaytax.com/vat-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 days: German annual VAT return 2026 due · filed by tax 
+ advisor
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
